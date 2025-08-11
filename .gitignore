@@ -1,0 +1,47 @@
+# Unity auto-generated folders
+[Ll]ibrary/
+[Ll]ibrary/**.meta
+[Tt]emp/
+[Tt]emp/**.meta
+[Oo]bj/
+[Oo]bj/**.meta
+[Bb]uild/
+[Bb]uild/**.meta
+[Bb]uilds/
+[Bb]uilds/**.meta
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Cache
+AssetBundleCache/
+Cache/
+.cache/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# IDE-specific
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.user
+*.unityproj
+
+# Gradle cache (Android builds)
+.gradle/
+*.gradle
+*.apk
+*.aab
+
+# Crash reports
+sysinfo.txt
+
+# PlasticSCM
+.plastic/
+
+# Ignore large Unity assets you can reinstall
+Assets/Cowsins/
+Assets/TextMesh Pro/
